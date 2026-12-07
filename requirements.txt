@@ -1,0 +1,9 @@
+# Versions of the environment used to run the smoke test and render the demo (macOS). Training ran on Colab GPU runtimes; those versions were not recorded (unverified).
+torch==2.15.0
+torchvision
+numpy==2.4.6
+opencv-python==5.1.0
+pandas
+scikit-learn
+ultralytics  # only to build the training features (vehicle masks)
+# export only: coremltools, pillow

@@ -1,0 +1,12 @@
+release/*
+!release/CHECKPOINTS.md
+!release/DRIVE_CHECKPOINTS_WANTED.txt
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.mlpackage
+__pycache__/
+.venv/
+third_party/modeling_finetune.py
+/work/
