@@ -4,7 +4,11 @@ A re-implementation of the Nexar-challenge 3rd-place idea ("Two Frames Is All Yo
 
 ## Demo
 
-![Demo: this model's risk on three Nexar clips](media/demo.gif)
+<!-- inline-videos -->
+**Demo video** ([full-quality file](media/demo.mp4))
+
+https://github.com/user-attachments/assets/4ddd772b-55c6-4936-833a-c4e1c1eee167
+
 
 [Demo video, mp4](media/demo.mp4). Left: a Nexar clip (10 s). Right: this model's saved risk over time, its warning level (yellow line, 0.158) and danger level (red line, 0.488), the annotator's alert time and the marked collision. Only saved model outputs are drawn (`demo_data/clips.json`); nothing is predicted when you render. Re-render with `python scripts/render_demo.py --out media/demo.mp4`.
 
